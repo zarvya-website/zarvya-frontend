@@ -1,6 +1,6 @@
 import "bootstrap/dist/css/bootstrap.min.css";
 import BootstrapClient from "./BootstrapClient";
-import { Cormorant_Garamond, Work_Sans } from "next/font/google";
+import { Cormorant_Garamond, Outfit } from "next/font/google";
 import "./globals.css";
 import "@/styles/stylesheet.css";
 import Header from "@/components/header";
@@ -12,10 +12,10 @@ const cormorant = Cormorant_Garamond({
     weight: ["400", "500", "600", "700"],
 });
 
-const workSans = Work_Sans({
+const outfit = Outfit({
     subsets: ["latin"],
-    variable: "--font-work-sans",
-    weight: ["400", "500", "600", "700"],
+    weight: ["300", "400", "500", "600", "700"],
+    variable: "--font-outfit",
 });
 
 export const metadata = {
@@ -26,7 +26,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
     return (
         <html lang="en">
-            <body className={`${cormorant.variable} ${workSans.variable}`}>
+            <body className={`${cormorant.variable} ${outfit.variable}`}>
                 <BootstrapClient />
                 <Header />
                 {children}

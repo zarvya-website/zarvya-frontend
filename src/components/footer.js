@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import { faFacebook, faInstagram, faYoutube, faLinkedinIn, faLinktree, faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 
 export default function Footer() {
@@ -14,12 +15,13 @@ export default function Footer() {
                         </div>
 
                         <div className="footer-newsletter">
-                            <h3>Join the ZARVYA Family</h3>
+                            <Link href="/contact">Bulk & Wholesale Enquiry <FontAwesomeIcon icon={faArrowRight} /></Link>
+                            {/* <h3>Join the ZARVYA Family</h3>
                             <p>Subscribe to discover handcrafted treasures and exclusive collections.</p>
                             <form className="newsletter-form">
                                 <input type="email" placeholder="Enter your email address..." />
                                 <button type="submit">Subscribe <span>→</span></button>
-                            </form>
+                            </form> */}
                         </div>
                     </div>
                     <div className="footer-divider"></div>
@@ -41,23 +43,22 @@ export default function Footer() {
                                 <li><Link href="#">Our Artisans</Link></li>
                                 <li><Link href="#">Our Mission</Link></li>
                                 <li><Link href="#">FAQs</Link></li>
+                                <li><Link href="#">Blogs</Link></li>
                             </ul>
                         </div>
                         <div className="footer-column">
                             <h4>COLLECTIONS</h4>
                             <ul>
-                                <li><Link href="#">Juttis & Mojris</Link></li>
-                                <li><Link href="#">Potli Bags</Link></li>
-                                <li><Link href="#">Bangles</Link></li>
-                                <li><Link href="#">Home Décor</Link></li>
-                                <li><Link href="#">Tableware</Link></li>
+                                <li><Link href="#">Zarvya Addon</Link></li>
+                                <li><Link href="#">Zarvya Living</Link></li>
+                                <li><Link href="#">Zarvya Decor</Link></li>
+                                <li><Link href="#">Zarvya Gifting</Link></li>
+                                <li><Link href="#">Zarvya Tableware</Link></li>
                             </ul>
                         </div>
                         <div className="footer-column">
                             <h4>QUICK LINKS</h4>
                             <ul>
-                                <li><Link href="#">Shipping Policy</Link></li>
-                                <li><Link href="#">Returns & Refunds</Link></li>
                                 <li><Link href="#">Privacy Policy</Link></li>
                                 <li><Link href="#">Terms & Conditions</Link></li>
                             </ul>
@@ -66,7 +67,7 @@ export default function Footer() {
                             <h4>GET IN TOUCH</h4>
                             <ul>
                                 <li><Link href="mailto:zarvyacrafts@gmail.com">zarvyacrafts@gmail.com</Link></li>
-                                <li><Link href="tel:+919871908957">+91-9871908957</Link></li>
+                                <li><Link href="tel:+919319997765">+91-9319997765</Link></li>
                             </ul>
                         </div>
                     </div>

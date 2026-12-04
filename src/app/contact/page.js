@@ -37,7 +37,7 @@ export default function Page() {
                                 <p>We believe every traditional art form has a story worth sharing with the world. India is a land of extraordinary history, culture and traditions. As Indian women, we feel deeply connected to our heritage and take immense pride in it's vibrant colors, artistic traditions and timeless craftsmanship.</p>
                                 <ul>
                                     <li>Email Address: <Link href="mailto:zarvyacrafts@gmail.com">zarvyacrafts@gmail.com</Link></li>
-                                    <li>Phone Number: <Link href="tel:+919871908957">+91-9871908957</Link></li>
+                                    <li>Phone Number: <Link href="tel:+919871908957">+91-9319997765</Link></li>
                                 </ul>
                             </div>
                         </div>

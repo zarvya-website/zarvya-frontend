@@ -138,43 +138,26 @@ export default function Home() {
                 </div>
             </section>
 
-            <section className="vision-sec">
+            <section className="about-architect">
                 <div className="container">
-                    <div className="row justify-content-center">
-                        <div className="col-md-11 text-center">
-                            <div className="content-area">
-                                <Image src="/images/top-line.webp" alt="top-line" className="img-fluid mb-4" width={500} height={103} />
-                                <h2>Our Vision</h2>
-                                <p>To become a globally recognized Indian handicrafts and contemporary lifestyle brand that <br/> celebrates traditional craftsmanship and empowers women artisans from all corners of India. </p>
+                    <div className="row">
+                        <div className="col-md-7">
+                            <div className="about-image">
+                                <Image src="/images/artisan-02.webp" alt="about-architect" className="img-fluid w-100 mb-5" width={746} height={419} />
                             </div>
-                            <div className="img-grid">
-                                <div className="vision-box">
-                                    <div className="img-box">
-                                        <Image src="/images/global.webp" alt="global" className="img-fluid" width={278} height={200} />
-                                    </div>
-                                    <span className="d-block">A Global Indian Brand</span>
-                                    <Image src="/images/bottom-line.webp" alt="top-line" className="img-fluid design-img" width={100} height={10} />
+                            <p>Our vision is to make Indian artistry relevant to today's world, while preserving its originality and cultural footprint. To carry India's timeless craftsmanship beyond borders, weaving the soul of Indian tradition and the aspirations of the craftsmen with the spirit of modern design and giving Indian artistry a home in contemporary lifestyles across the world. </p>
+                            <q>Carrying India's timeless craftsmanship beyond borders, giving Indian artistry a home in contemporary lifestyles across the world.</q>
+                        </div>
+                        <div className="col-md-5">
+                            <div className="content">
+                                <div className="vision-heading">
+                                    <h2>Our Inspiration, Our Vision.</h2>
+                                    <span>Rooted in heritage, inspired by creativity, designed for the world.</span>
                                 </div>
-                                <div className="vision-box">
-                                    <div className="img-box">
-                                        <Image src="/images/traditional.webp" alt="traditional" className="img-fluid" width={278} height={200} />
-                                    </div>
-                                    <span className="d-block">Preserving Traditional Craft</span>
-                                    <Image src="/images/bottom-line.webp" alt="top-line" className="img-fluid design-img" width={100} height={10} />
-                                </div>
-                                <div className="vision-box">
-                                    <div className="img-box">
-                                        <Image src="/images/empowering.webp" alt="empowering" className="img-fluid" width={278} height={200} />
-                                    </div>
-                                    <span className="d-block">Empowering Women Artisans</span>
-                                    <Image src="/images/bottom-line.webp" alt="top-line" className="img-fluid design-img" width={100} height={10} />
-                                </div>
-                                <div className="vision-box">
-                                    <div className="img-box">
-                                        <Image src="/images/heritage.webp" alt="heritage" className="img-fluid" width={278} height={200} />
-                                    </div>
-                                    <span className="d-block">Bridging Heritage & Modern Living</span>
-                                    <Image src="/images/bottom-line.webp" alt="top-line" className="img-fluid design-img" width={100} height={10} />
+                                <div className="about-video">
+                                        <video autoPlay muted loop playsInline controls preload="auto" className="about-video__media">
+                                        <source src="/videos/about-video.mp4" type="video/mp4" />
+                                    </video>
                                 </div>
                             </div>
                         </div>
@@ -182,7 +165,7 @@ export default function Home() {
                 </div>
             </section>
 
-            <section className="artisans-sec">
+            <section className="section-padding artisans-sec">
                 <div className="container">
                     <div className="row">
                         <div className="col-md-7 p-0">
@@ -211,34 +194,6 @@ export default function Home() {
                                     </div>
                                 </SwiperSlide>
                             </Swiper>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section className="zarvya-trends section-padding">
-                <div className="container-fluid">
-                    <div className="row">
-                        <div className="col-md-8">
-                            <Link href="/" className="trend-card">
-                                <Image src="/images/side-img.webp" alt="Zarvya New Trends Collection" width={923} height={450} />
-                            </Link>
-                        </div>
-                        <div className="col-md-4">
-                            <div className="trend-categories">
-                                <Link href="/" className="category-card">
-                                    <Image src="/images/side-img-02.webp" alt="Tableware Collection" width={215} height={215} />
-                                </Link>
-                                <Link href="/" className="category-card">
-                                    <Image src="/images/juttis-mojiris.webp" alt="Home Decor Collection" width={215} height={215} />
-                                </Link>
-                                <Link href="/" className="category-card">
-                                    <Image src="/images/bangles-img.webp" alt="Juttis and Mojris" width={215} height={215} />
-                                </Link>
-                                <Link href="/" className="category-card">
-                                    <Image src="/images/side-03.webp" alt="Potli Bags Collection" width={215} height={215} />
-                                </Link>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -277,8 +232,8 @@ export default function Home() {
                             </div>
                         </div>
                         <div className="content-area text-center">
-                            <Image src="/images/top-line.webp" alt="top-line" className="img-fluid mb-4" width={500} height={103} />
                             <h2>Where tradition finds a home.</h2>
+                            <Image src="/images/top-line.webp" alt="top-line" className="img-fluid mb-4" width={500} height={103} />
                             <p> From timeless handcrafted treasures to thoughtfully designed lifestyle accents, every creation carries a story of artistry, culture and care.</p>
                             <p> Discover the beauty of handmade, where heritage meets contemporary living and every detail is made to be cherished.</p>
                         </div>
@@ -301,104 +256,48 @@ export default function Home() {
                 </div>
             </section>
 
-            <section className="section-padding faq">
+            <section className="blogs section-padding">
                 <div className="container">
+                    <div className="section-heading">
+                        <h2>Our Latest Insight</h2>
+                    </div>
                     <div className="row">
-                        <div className="col-md-5 pe-5">
-                            <h2 className="mb-4 head">Frequently Asked Questions</h2>
-                            <Image src="/images/heritage.webp" alt="heritage" className="img-fluid" width={490} height={276} />
-                        </div>
-                        <div className="col-md-7">
-                            <div className="accordion accordion-flush" id="accordionFaq">
-                                <div className="accordion-item">
-                                    <h2 className="accordion-header">
-                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" >Q1. What makes your products special?</button>
-                                    </h2>
-                                    <div id="flush-collapseOne" className="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
-                                        <div className="accordion-body">
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo nec lorem tincidunt feugiat. Curabitur sed magna at erat consequat tincidunt.</p>
-                                        </div>
-                                    </div>
+                        <div className="col-md-4">
+                            <div className="blog-box">
+                                <div className="img-box">
+                                    <Image src="/images/artisan-01.webp" alt="blog-image" className="img-fluid" width={415} height={444} />
                                 </div>
-                                <div className="accordion-item">
-                                    <h2 className="accordion-header">
-                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" >Q2. What makes your products special?</button>
-                                    </h2>
-                                    <div id="flush-collapseTwo" className="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                        <div className="accordion-body">
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo nec lorem tincidunt feugiat. Curabitur sed magna at erat consequat tincidunt.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h2 className="accordion-header">
-                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" >Q3. What makes your products special?</button>
-                                    </h2>
-                                    <div id="flush-collapseThree" className="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                        <div className="accordion-body">
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo nec lorem tincidunt feugiat. Curabitur sed magna at erat consequat tincidunt.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h2 className="accordion-header">
-                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" >Q4. What makes your products special?</button>
-                                    </h2>
-                                    <div id="flush-collapseFour" className="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                        <div className="accordion-body">
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo nec lorem tincidunt feugiat. Curabitur sed magna at erat consequat tincidunt.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h2 className="accordion-header">
-                                        <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" >Q5. What makes your products special?</button>
-                                    </h2>
-                                    <div id="flush-collapseFive" className="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                        <div className="accordion-body">
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo nec lorem tincidunt feugiat. Curabitur sed magna at erat consequat tincidunt.</p>
-                                        </div>
-                                    </div>
+                                <div className="content-area">
+                                    <h2>Lorem Ipsum is simply dummy text of the printing and typesetting industry</h2>
+                                    <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution</p>
+                                    <Link href="">Read More</Link>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section className="guarantees-sec section-padding">
-                <div className="container">
-                    <div className="section-heading text-center">
-                        <h2>Our <em>Promise</em></h2>
-                        <p>Thoughtfully crafted. Beautifully delivered.</p>
-                    </div>
-                    <div className="guarantees-grid">
-                        <div className="guarantee-card">
-                            <div className="guarantee-icon">
-                                <Image src="/images/exclusive.webp" alt="Craftsmanship" className="img-fluid" width={30} height={30} />
+                        <div className="col-md-4">
+                            <div className="blog-box">
+                                <div className="img-box">
+                                    <Image src="/images/artisan-02.webp" alt="blog-image" className="img-fluid" width={415} height={444} />
+                                </div>
+                                <div className="content-area">
+                                    <h2>Lorem Ipsum is simply dummy text of the printing and typesetting industry</h2>
+                                    <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution</p>
+                                    <Link href="">Read More</Link>
+                                </div>
                             </div>
-                            <h3>Made with Care</h3>
-                            <p>Every creation reflects thoughtful detailing and skilled craftsmanship.</p>
                         </div>
-                        <div className="guarantee-card">
-                            <div className="guarantee-icon">
-                                <Image src="/images/contemporary.webp" alt="Indian Heritage" className="img-fluid" width={30} height={30} />
+                        <div className="col-md-4">
+                            <div className="blog-box">
+                                <div className="img-box">
+                                    <Image src="/images/artisan-03.webp" alt="blog-image" className="img-fluid" width={415} height={444} />
+                                </div>
+                                <div className="content-area">
+                                    <h2>Lorem Ipsum is simply dummy text of the printing and typesetting industry</h2>
+                                    <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution</p>
+                                    <Link href="">Read More</Link>
+                                </div>
                             </div>
-                            <h3>Rooted in Heritage</h3>
-                            <p>Celebrating India's rich traditions through timeless handcrafted artistry.</p>
                         </div>
-                        <div className="guarantee-card">
-                            <div className="guarantee-icon">
-                                <Image src="/images/artisan.webp" alt="Customer Experience" className="img-fluid" width={30} height={30} />
-                            </div>
-                            <h3>Thoughtfully Yours</h3>
-                            <p>Bringing you a seamless and memorable experience, every step of the way.</p>
-                        </div>
-                    </div>
-                    <div className="guarantees-bottom">
-                        <span className="bottom-line"></span>
-                        <p>Every creation carries a story — <strong>made with heritage, crafted with heart.</strong></p>
-                        <span className="bottom-line"></span>
                     </div>
                 </div>
             </section>

@@ -71,7 +71,6 @@ export default function Page() {
                     <div className="row align-items-center">
                         <div className="col-md-5">
                             <div className="content-div text-center">
-                                <Image src="/images/rose-flower.webp" alt="rose-flower" className="img-fluid top-img" width={120} height={80} />
                                 <h2>Beyond Products, Into Stories</h2>
                                 <p>Through Zarvya, we want the world to experience India not only through our products- but also through the stories behind the rich cultural legacy, that have transcended and evolved through time and travelled through generations, reflecting and touching each of our creations. We want the world to explore the endless possibilities such an amalgamation can create. </p>
                             </div>
@@ -87,99 +86,7 @@ export default function Page() {
                 </div>
             </section>
 
-            <section className="about-architect">
-                <div className="container">
-                    <div className="row">
-                        <div className="col-md-7">
-                            <div className="about-image">
-                                <Image src="/images/artisan-02.webp" alt="about-architect" className="img-fluid w-100 mb-5" width={746} height={419} />
-                            </div>
-                            <p>Our vision is to make Indian artistry relevant to today's world, while preserving its originality and cultural footprint. To carry India's timeless craftsmanship beyond borders, weaving the soul of Indian tradition and the aspirations of the craftsmen with the spirit of modern design and giving Indian artistry a home in contemporary lifestyles across the world. </p>
-                            <q>Carrying India's timeless craftsmanship beyond borders, giving Indian artistry a home in contemporary lifestyles across the world.</q>
-                        </div>
-                        <div className="col-md-5">
-                            <div className="content">
-                                <div className="vision-heading">
-                                    <h2>Our Inspiration, Our Vision.</h2>
-                                    <span>Rooted in heritage, inspired by creativity, designed for the world.</span>
-                                </div>
-                                <div className="about-video">
-                                        <video autoplay muted loop playsInline controls preload="auto" className="about-video__media">
-                                        <source src="/videos/about-video.mp4" type="video/mp4" />
-                                    </video>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section className="mision-sec">
-                <Image src="/images/leaf.webp" alt="leaf" className="top-leaf" width={350} height={233} />
-                <div className="container-fluid p-0">
-                    <div className="row">
-                        <div className="col-md-5 p-0">
-                            <div className="img-side">
-                                <Image src="/images/mission-img.webp" alt="mission-img" class="img-fluid" width={514} height={587} />
-                            </div>
-                        </div>
-                        <div className="col-md-7 p-0">
-                            <div className="content">
-                                <h2>Our Mission</h2>
-                                <span className="sub">Bridging Heritage & Modern Living</span>
-                                <ul>
-                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Promote Indian handicrafts worldwide.</li>
-                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Create India inspired goods that are relevant to modern global lifestyles.</li>
-                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Support and empower women artisans through employment opportunities.</li>
-                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Export high-quality handmade products to international markets.</li>
-                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Preserve India's traditional art and craftsmanship.</li>
-                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span>Environmentally sustainable products and ethical practices.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section className="section-padding founder-sec">
-                <div className="container">
-                    <div className="row">
-                        <div className="col-md-5">
-                            <Image src="/images/leaf-top-img.webp" alt="flower" className="img-fluid top-img" width={100} height={53} />
-                            <span>About the Founder</span>
-                            <h2> The Women <em>Behind Zarvya</em></h2>
-                            <div className="founder-line"></div>
-                            <p> Zarvya is a women-led handicrafts and lifestyle brand founded by Ms Barkha Garg and Ms Aarti Gomes Vaid. Dedicated to promoting and bringing India's rich heritage to the world through a vast array of premium handcrafted products. </p>
-                        </div>
-                        <div className="col-md-7">
-                            <div className="founder-grid">
-                                <div className="founder-card">
-                                    <div className="founder-div">
-                                        <div className="founder-image">
-                                            <Image src="/images/bangles.webp" alt="Ms Barkha Garg" width={321} height={387} />
-                                        </div>
-                                    </div>
-                                    <div className="founder-name">
-                                        <h3>Ms Barkha Garg</h3>
-                                    </div>
-                                </div>
-                                <div className="founder-card">
-                                    <div className="founder-div">
-                                        <div className="founder-image">
-                                            <Image src="/images/bangles.webp" alt="Ms Barkha Garg" width={321} height={387} />
-                                        </div>
-                                    </div>
-                                    <div className="founder-name">
-                                        <h3>Ms Aarti Gomes Vaid</h3>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section className="section-padding promise-sec">
+             <section className="section-padding promise-sec">
                 <div className="container">
                     <div className="row justify-content-center mb-4">
                         <div className="col-md-8 text-center">
@@ -216,6 +123,33 @@ export default function Page() {
                             </div>
                             <h3>Tradition Meets Modernity</h3>
                             <span>Blending Indian heritage with contemporary design.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section className="mision-sec">
+                <Image src="/images/leaf.webp" alt="leaf" className="top-leaf" width={350} height={233} />
+                <div className="container-fluid p-0">
+                    <div className="row">
+                        <div className="col-md-5 p-0">
+                            <div className="img-side">
+                                <Image src="/images/mission-img.webp" alt="mission-img" class="img-fluid" width={514} height={587} />
+                            </div>
+                        </div>
+                        <div className="col-md-7 p-0">
+                            <div className="content">
+                                <h2>Our Mission</h2>
+                                <span className="sub">Bridging Heritage & Modern Living</span>
+                                <ul>
+                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Promote Indian handicrafts worldwide.</li>
+                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Create India inspired goods that are relevant to modern global lifestyles.</li>
+                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Support and empower women artisans through employment opportunities.</li>
+                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Export high-quality handmade products to international markets.</li>
+                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span> Preserve India's traditional art and craftsmanship.</li>
+                                    <li><span><Image src="/images/contemporary.webp" alt="contemporary" className="img-fluid" width={30} height={22} /></span>Environmentally sustainable products and ethical practices.</li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>

@@ -1,6 +1,9 @@
+'use client'
+
+import Link from "next/link";
+import Image from "next/image";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import Image from "next/image";
 
 export default function Page() {
     return (
@@ -32,6 +35,10 @@ export default function Page() {
                                 <p className="kicker">Custom & Bulk Solutions</p>
                                 <h1>Handicraft Export Solutions for Your Business</h1>
                                 <p>We believe every traditional art form has a story worth sharing with the world. India is a land of extraordinary history, culture and traditions. As Indian women, we feel deeply connected to our heritage and take immense pride in it's vibrant colors, artistic traditions and timeless craftsmanship.</p>
+                                <ul>
+                                    <li>Email Address: <Link href="mailto:zarvyacrafts@gmail.com">zarvyacrafts@gmail.com</Link></li>
+                                    <li>Phone Number: <Link href="tel:+919871908957">+91-9871908957</Link></li>
+                                </ul>
                             </div>
                         </div>
                         <div className="col-md-6">
@@ -90,7 +97,7 @@ export default function Page() {
                                     <h3 className="group-title spaced">Order & Requirement Details</h3>
                                     <div className="form-grid">
                                         <div className="field">
-                                            <label>Type of Inquiry *</label>
+                                            <label>Type of Inquiry</label>
                                             <select name="type">
                                                 <option>Bulk Order (50+ pieces)</option>
                                                 <option>Sample Request</option>
@@ -99,7 +106,7 @@ export default function Page() {
                                             </select>
                                         </div>
                                         <div className="field">
-                                            <label>Product Category Interested In *</label>
+                                            <label>Product Category Interested In</label>
                                             <select name="category">
                                                 <option>Select Product Category</option>
                                                 <option>Wooden Elephant Showpieces</option>
@@ -110,7 +117,7 @@ export default function Page() {
                                             </select>
                                         </div>
                                         <div className="field">
-                                            <label>Estimated Order Quantity *</label>
+                                            <label>Estimated Order Quantity</label>
                                             <select name="qty">
                                                 <option>Select Estimated Quantity</option>
                                                 <option>50 - 100 pieces</option>
@@ -120,7 +127,7 @@ export default function Page() {
                                             </select>
                                         </div>
                                         <div className="field">
-                                            <label>Customization Required *</label>
+                                            <label>Customization Required</label>
                                             <select name="custom">
                                                 <option>Select Customization Required</option>
                                                 <option>No customization</option>
@@ -130,7 +137,7 @@ export default function Page() {
                                             </select>
                                         </div>
                                         <div className="field full">
-                                            <label>Message *</label>
+                                            <label>Message</label>
                                             <textarea name="message" placeholder="Share design references, market preferences, timelines, or any special requirements"></textarea>
                                         </div>
                                     </div>
@@ -141,7 +148,7 @@ export default function Page() {
                                                 <input type="file" name="files" multiple />
                                                 <div className="box">
                                                     <span>Choose files (JPG, PNG, PDF, DOC, XLS)</span>
-                                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#39352e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"></path></svg>
+                                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#39352e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"></path></svg>
                                                 </div>
                                             </div>
                                         </div>

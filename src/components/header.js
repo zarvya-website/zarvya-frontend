@@ -36,6 +36,9 @@ export default function Header() {
                                     <Link href="/about">About</Link>
                                 </li>
                                 <li>
+                                    <Link href="/about">New Arrivals</Link>
+                                </li>
+                                <li>
                                     <Link href="/">Products <FontAwesomeIcon icon={faChevronDown} /></Link>
                                 </li>
                                 <li>
@@ -46,7 +49,7 @@ export default function Header() {
                                 </li>
                             </ul>
                         </div>
-                        <Link href="/" className="header-button">Enquire Now</Link>
+                        <Link href="/contact" className="header-button">Enquire Now</Link>
                     </nav>
                 </div>
             </header>

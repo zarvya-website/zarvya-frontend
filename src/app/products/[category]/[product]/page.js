@@ -1,9 +1,19 @@
+'use client'
+
 import Link from "next/link";
 import Image from "next/image";
+import { useRef, useState } from 'react';
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Thumbs } from 'swiper/modules';
+import 'swiper/css/thumbs';
+import 'swiper/css';
 
 export default function Page() {
+
+    const [thumbsSwiper, setThumbsSwiper] = useState(null);
+
     return (
         <>
             <section className="breadcrumb-sec">
@@ -25,7 +35,46 @@ export default function Page() {
             <section className="products-details">
                 <div className="container">
                     <div className="row">
-                        <div className="col-md-6"></div>
+                        <div className="col-md-6">
+                            <div className="product-images">
+                                <Swiper thumbs={{ swiper: thumbsSwiper }} modules={[Thumbs]} grabCursor={true}>
+                                    <SwiperSlide>
+                                        <div className="img-box">
+                                            <Image src="/images/zarvya-addon.webp" width={636} height={500} alt="product-image" className="img-fluid" />
+                                        </div>
+                                    </SwiperSlide>
+                                    <SwiperSlide>
+                                        <div className="img-box">
+                                            <Image src="/images/zarvya-living.webp" width={636} height={500} alt="product-image" className="img-fluid" />
+                                        </div>
+                                    </SwiperSlide>
+                                    <SwiperSlide>
+                                        <div className="img-box">
+                                            <Image src="/images/zarvya-decor.webp" width={636} height={500} alt="product-image" className="img-fluid" />
+                                        </div>
+                                    </SwiperSlide>
+                                </Swiper>
+                            </div>
+                            <div className="thumbs">
+                                <Swiper onSwiper={setThumbsSwiper} spaceBetween={16} slidesPerView={4} modules={[Thumbs]} grabCursor={true}>
+                                    <SwiperSlide>
+                                        <div className="img-box">
+                                            <Image src="/images/zarvya-addon.webp" width={636} height={500} alt="product-image" className="img-fluid" />
+                                        </div>
+                                    </SwiperSlide>
+                                    <SwiperSlide>
+                                        <div className="img-box">
+                                            <Image src="/images/zarvya-living.webp" width={636} height={500} alt="product-image" className="img-fluid" />
+                                        </div>
+                                    </SwiperSlide>
+                                    <SwiperSlide>
+                                        <div className="img-box">
+                                            <Image src="/images/zarvya-decor.webp" width={636} height={500} alt="product-image" className="img-fluid" />
+                                        </div>
+                                    </SwiperSlide>
+                                </Swiper>
+                            </div>
+                        </div>
                         <div className="col-md-6">
                             <div className="content-area">
                                 <p className="tag">Sculptures & Figurines</p>
@@ -49,8 +98,7 @@ export default function Page() {
                                     </div>
                                 </div>
                                 <div className="action-button">
-                                    <Link href="/contact" className="wholesale">Inquire for Wholesales <FontAwesomeIcon icon={faArrowRight} /></Link>
-                                    <Link href="#" className="export">Request Export Catalogue</Link>
+                                    <Link href="/contact">Inquire for Wholesales <FontAwesomeIcon icon={faArrowRight} /></Link>
                                 </div>
                                 <div className="trust-badge">
                                     <div>
@@ -132,12 +180,62 @@ export default function Page() {
                 </div>
             </section>
 
-            <section className="related-products section-padding">
-                <div className="container">
+            <section className="related-products products section-padding">
+                <div className="container-fluid">
                     <div className="content-area">
                         <span className="tag text-center">You May Also Like</span>
                         <h2 className="text-center">Explore More Handcrafted Creations</h2>
                     </div>
+                    <Swiper slidesPerView={4} spaceBetween={20} grabCursor={true}>
+                        <SwiperSlide>
+                            <Link href="/products/zarvya-living/product-name" className="product-card">
+                                <div className="img-box">
+                                    <Image src="/images/zarvya-addon.webp" alt="zarvya-addon" width={327} height={436} className="img-fluid img-main" />
+                                    <Image src="/images/zarvya-living.webp" alt="zarvya-living" width={327} height={436} className="img-fluid img-hover" />
+                                    <span className="export-badge"><i></i> Export ready</span>
+                                </div>
+                                <div className="content-area">
+                                    <h3>Product Name</h3>
+                                </div>
+                            </Link>
+                        </SwiperSlide>
+                        <SwiperSlide>
+                            <Link href="/products/zarvya-living/product-name" className="product-card">
+                                <div className="img-box">
+                                    <Image src="/images/zarvya-living.webp" alt="zarvya-living" width={327} height={436} className="img-fluid img-main" />
+                                    <Image src="/images/zarvya-addon.webp" alt="zarvya-addon" width={327} height={436} className="img-fluid img-hover" />
+                                    <span className="export-badge"><i></i> Export ready</span>
+                                </div>
+                                <div className="content-area">
+                                    <h3>Product Name</h3>
+                                </div>
+                            </Link>
+                        </SwiperSlide>
+                        <SwiperSlide>
+                            <Link href="/products/zarvya-living/product-name" className="product-card">
+                                <div className="img-box">
+                                    <Image src="/images/zarvya-decor.webp" alt="zarvya-decor" width={327} height={436} className="img-fluid img-main" />
+                                    <Image src="/images/zarvya-gifting.webp" alt="zarvya-gifting" width={327} height={436} className="img-fluid img-hover" />
+                                    <span className="export-badge"><i></i> Export ready</span>
+                                </div>
+                                <div className="content-area">
+                                    <h3>Product Name</h3>
+                                </div>
+                            </Link>
+                        </SwiperSlide>
+                        <SwiperSlide>
+                            <Link href="/products/zarvya-living/product-name" className="product-card">
+                                <div className="img-box">
+                                    <Image src="/images/zarvya-gifting.webp" alt="zarvya-gifting" width={327} height={436} className="img-fluid img-main" />
+                                    <Image src="/images/zarvya-decor.webp" alt="zarvya-decor" width={327} height={436} className="img-fluid img-hover" />
+                                    <span className="export-badge"><i></i> Export ready</span>
+                                </div>
+                                <div className="content-area">
+                                    <h3>Product Name</h3>
+                                </div>
+                            </Link>
+                        </SwiperSlide>
+                    </Swiper>
                 </div>
             </section>
         </>

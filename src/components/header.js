@@ -36,10 +36,10 @@ export default function Header() {
                                     <Link href="/about">About</Link>
                                 </li>
                                 <li>
-                                    <Link href="/about">New Arrivals</Link>
+                                    <Link href="/">New Arrivals</Link>
                                 </li>
                                 <li>
-                                    <Link href="/">Products <FontAwesomeIcon icon={faChevronDown} /></Link>
+                                    <Link href="/products">Products</Link>
                                 </li>
                                 <li>
                                     <Link href="/">Export</Link>
